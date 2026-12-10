@@ -6,6 +6,7 @@ My simple vim configuration based on vim's native package support and git (Vim 8
 
     git clone --recursive https://code.f2n.me/finn/vim.git ~/.vim
     ln -s ~/.vim/.vimrc ~/
+    pack/plugins/start/fzf/install --bin
 
 Optionally you can use YouCompleteMe or set other custom configurations:
 
