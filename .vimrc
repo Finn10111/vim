@@ -2,8 +2,9 @@
 
 filetype plugin on
 
-" map leader key to ,
-let mapleader=','
+" map leader key to Space
+let mapleader = " "
+let maplocalleader = " "
 
 " activate statusline
 set laststatus=2
@@ -112,16 +113,20 @@ nnoremap <C+g> :YcmCompleter GoToDefinition
 " enable Rainbow Parentheses Improved
 let g:rainbow_active = 1
 
-" ctrlp.vim: exclude some directories
-let g:ctrlp_custom_ignore = {
-  \ 'dir':  '(\v[\/]\.(git|hg|svn)|((bin/|lib/))',
-  \ 'file': '\v\.(exe|so|dll)$',
-  \ 'link': 'some_bad_symbolic_links',
-  \ }
-
 " toggle buffers
 map <leader>n :bnext<cr>
 map <leader>p :bprevious<cr>
 map <leader>d :bdelete<cr>
+
+" fzf (install via apt or manually)
+set rtp+=/usr/share/doc/fzf/examples
+nnoremap <C-p>      :Files<CR>
+nnoremap <leader>b  :Buffers<CR>
+nnoremap <leader>g  :GFiles<CR>
+nnoremap <leader>/  :Rg<Space>
+nnoremap <leader>*  :Rg <C-r><C-w><CR>
+nnoremap <leader>l  :BLines<CR>
+nnoremap <leader>h  :History<CR>
+nnoremap <leader>:  :Commands<CR>
 
 call SourceIfExists("~/.vimrc.local")

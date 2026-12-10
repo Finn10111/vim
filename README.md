@@ -46,7 +46,7 @@ ALE's fixers need to be enabled, some are already enabled in .vimrc but you can 
 * Everforest color scheme: https://github.com/sainnhe/everforest (enabled by default)
 * Happy Hacking color scheme: https://gitlab.com/yorickpeterse/happy_hacking.vim
 * vim-devicons: https://github.com/ryanoasis/vim-devicons
-* ctrlp.vim: https://github.com/ctrlpvim/ctrlp.vim
+* fzf.vim: https://github.com/junegunn/fzf.vim
 * lightline.vim: https://github.com/itchyny/lightline.vim
 * NERDTree: https://github.com/preservim/nerdtree
 * NERD Commenter: https://github.com/preservim/nerdcommenter
@@ -87,15 +87,16 @@ Change split's width and height
     Ctrl+W =: equalize width and height of all windows
 
 
-### ctrlp.vim
+### fzf.vim
 
-Open CtrlP (just type for easy searching)
-
-    <c-p>
-
-Toggle modes (buffer, MRU, files - while CtrlP is open)
-
-    <c-f>
+    <C-p>      :Files<CR>
+    <leader>b  :Buffers<CR>
+    <leader>g  :GFiles<CR>
+    <leader>/  :Rg<Space>
+    <leader>*  :Rg <C-r><C-w><CR>
+    <leader>l  :BLines<CR>
+    <leader>h  :History<CR>
+    <leader>:  :Commands<CR>
 
 ### NERDTree
 
